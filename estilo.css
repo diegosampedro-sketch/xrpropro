@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #eeeeee;
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.caja {
+    flex: 1 1 200px;
+    padding: 40px 10px;
+    color: white;
+    font-size: 24px;
+}
+
+.caja1 {
+    background-color: #5e0b2a;
+}
+
+.caja2 {
+    background-color: #2ecc71;
+}
+
+.caja3 {
+    background-color: #a8b659;
+}
+
+@media (max-width: 600px) {
+    .contenedor {
+        flex-direction: column;
+    }
+}
